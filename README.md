@@ -41,10 +41,14 @@
 ### Week 9：期中資料前處理報告
 - [x] 完成 `DATA_REPORT.md` 與 `reports/figures/` 對照截圖，建立 Release `v0.5-midterm`。
 
-### Week 10：關鍵字檢索 vs 語意檢索 (Keyword vs Semantic Retrieval)
+### Week 10：關鍵字檢索 (第 1 節)
 - [x] 安裝 jieba、rank_bm25、scikit-learn、sentence-transformers，下載句向量模型 `bge-small-zh-v1.5` 至 `models/` (不上傳)。
-- [x] 實作 TF-IDF、BM25、句向量 (dense) 三種檢索，完成 7 個 TODO。
-- [x] 以 10 個校規問題人工判斷 hit@3：TF-IDF 0.4、BM25 0.5、Dense 0.8；口語問題關鍵字檢索為 0，Dense 為 0.6。
+- [x] 執行 `10_setup.ipynb`，自動更新 `.gitignore` 與 `requirements.txt`，預先計算 chunks 向量。
+- [x] 完成第 1 節：jieba 斷詞、TF-IDF 檢索 (1-A)、BM25 檢索 `search_bm25` (1-B)。
+- **新增檔案**：`notebooks/10_setup.ipynb`、`notebooks/10_vector_similarity.ipynb`
+
+### Week 11：語意檢索與兩種檢索的比較 (第 2、3 節)
+- [x] 第 2 節：完成 `cosine` 函式 (2-A) 與句向量檢索 `search_dense` (2-B)。
+- [x] 第 3 節：以 10 個校規問題人工判斷 hit@3：TF-IDF 0.4、BM25 0.5、Dense 0.8；口語問題關鍵字檢索為 0，Dense 為 0.6。
 - [x] 設計 2 個自訂問題並完成 3 題反思。
-- **新增檔案**：`notebooks/10_setup.ipynb`、`notebooks/10_vector_similarity.ipynb`、`week10_retrieval_comparison.json`
-- **更新檔案**：`requirements.txt`、`.gitignore` (新增 `models/`、`data/embeddings/`)、`AI_USAGE.md`
+- **新增檔案**：`week10_retrieval_comparison.json`
