@@ -6,7 +6,7 @@
 
 | 工具 (例：ChatGPT、Gemini、Claude、Copilot) | 版本 / 方案 (例：免費版) | 用在哪幾週 |
 |---|---|---|
-最上面表格那行也要改：| Claude | 付費版 | Week 02、Week 08、Week 09、Week 10、Week 11 |
+| Claude | 付費版 | Week 02、Week 08～Week 15 |
 ---
 
 ## Week 04 / 08：PDF 資料輸入與前處理
