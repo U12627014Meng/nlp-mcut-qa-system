@@ -79,4 +79,4 @@
 - [x] **生成 G**：Groq openai/gpt-oss-120b，引用條號、找不到就說找不到
 - [x] **11 題測試**：答對 5 / 8，校規沒有時說找不到 3 / 3
 - [x] **自己出 3 題並親自查證**
-- [ ] （自學，12/27 前）Streamlit 網頁介面 app/app.py
+- [x] （自學）Streamlit 網頁介面 app/app.py：加上姓名學號、3 個範例問題按鈕、側邊欄滑桿調整取前幾名條文；執行方式 `streamlit run app/app.py`；截圖見 app/screenshot.png
